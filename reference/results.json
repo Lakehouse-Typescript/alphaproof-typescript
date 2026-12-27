@@ -1,0 +1,328 @@
+{
+  "checkpoint": "55457e5d282ef81665dbd80c0c17751d90c320d1b23722415ff6b321400245cc",
+  "simulations": 48,
+  "results": [
+    {
+      "dataset": "held-out",
+      "id": "and-associate",
+      "neural": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 6
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 11,
+        "tactics": 59
+      }
+    },
+    {
+      "dataset": "held-out",
+      "id": "compose",
+      "neural": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 6
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 9,
+        "tactics": 49
+      }
+    },
+    {
+      "dataset": "held-out",
+      "id": "iff-symmetry",
+      "neural": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 6
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 6,
+        "tactics": 33
+      }
+    },
+    {
+      "dataset": "held-out",
+      "id": "map-equality",
+      "neural": {
+        "status": "proved",
+        "simulations": 6,
+        "tactics": 33
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 5,
+        "tactics": 28
+      }
+    },
+    {
+      "dataset": "held-out",
+      "id": "sum-bound",
+      "neural": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 1
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 4
+      }
+    },
+    {
+      "dataset": "held-out",
+      "id": "existence",
+      "neural": {
+        "status": "proved",
+        "simulations": 2,
+        "tactics": 12
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 2,
+        "tactics": 10
+      }
+    },
+    {
+      "dataset": "held-out",
+      "id": "closed-false",
+      "neural": {
+        "status": "disproved",
+        "simulations": 1,
+        "tactics": 1
+      },
+      "grammar": {
+        "status": "disproved",
+        "simulations": 1,
+        "tactics": 4
+      }
+    },
+    {
+      "dataset": "held-out",
+      "id": "false-universal",
+      "neural": {
+        "status": "disproved",
+        "simulations": 26,
+        "tactics": 140
+      },
+      "grammar": {
+        "status": "disproved",
+        "simulations": 28,
+        "tactics": 149
+      }
+    },
+    {
+      "dataset": "minif2f",
+      "id": "mathd_numbertheory_1124",
+      "neural": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 1
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 4
+      }
+    },
+    {
+      "dataset": "minif2f",
+      "id": "mathd_numbertheory_299",
+      "neural": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 1
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 2
+      }
+    },
+    {
+      "dataset": "minif2f",
+      "id": "induction_12dvd4expnp1p20",
+      "neural": {
+        "status": "exhausted",
+        "simulations": 9,
+        "tactics": 48
+      },
+      "grammar": {
+        "status": "exhausted",
+        "simulations": 9,
+        "tactics": 48
+      }
+    },
+    {
+      "dataset": "minif2f",
+      "id": "mathd_numbertheory_345",
+      "neural": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 2
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 2
+      }
+    },
+    {
+      "dataset": "minif2f",
+      "id": "imo_1959_p1",
+      "neural": {
+        "status": "exhausted",
+        "simulations": 16,
+        "tactics": 76
+      },
+      "grammar": {
+        "status": "exhausted",
+        "simulations": 16,
+        "tactics": 76
+      }
+    },
+    {
+      "dataset": "minif2f",
+      "id": "mathd_numbertheory_5",
+      "neural": {
+        "status": "exhausted",
+        "simulations": 48,
+        "tactics": 262
+      },
+      "grammar": {
+        "status": "exhausted",
+        "simulations": 48,
+        "tactics": 280
+      }
+    },
+    {
+      "dataset": "minif2f",
+      "id": "mathd_numbertheory_207",
+      "neural": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 1
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 2
+      }
+    },
+    {
+      "dataset": "minif2f",
+      "id": "mathd_numbertheory_34",
+      "neural": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 1
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 4
+      }
+    },
+    {
+      "dataset": "minif2f",
+      "id": "mathd_numbertheory_99",
+      "neural": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 1
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 4
+      }
+    },
+    {
+      "dataset": "minif2f",
+      "id": "mathd_numbertheory_212",
+      "neural": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 1
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 2
+      }
+    },
+    {
+      "dataset": "minif2f",
+      "id": "mathd_numbertheory_320",
+      "neural": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 1
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 4
+      }
+    },
+    {
+      "dataset": "minif2f",
+      "id": "amc12b_2002_p2",
+      "neural": {
+        "status": "proved",
+        "simulations": 4,
+        "tactics": 21
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 4,
+        "tactics": 20
+      }
+    },
+    {
+      "dataset": "minif2f",
+      "id": "amc12a_2021_p3",
+      "neural": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 1
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 4
+      }
+    },
+    {
+      "dataset": "minif2f",
+      "id": "mathd_numbertheory_185",
+      "neural": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 1
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 4
+      }
+    },
+    {
+      "dataset": "minif2f",
+      "id": "mathd_numbertheory_582",
+      "neural": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 1
+      },
+      "grammar": {
+        "status": "proved",
+        "simulations": 1,
+        "tactics": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+AlphaProof TypeScript
+
+Independent implementation of the methods described by Hubert et al.,
+Olympiad-level formal mathematical reasoning with reinforcement learning.
+Nature 651, 607–613 (2026). Published online 12 November 2025.
+https://doi.org/10.1038/s41586-025-09833-y
+See Supplementary Tables 2–7 and Supplementary Data 1.
+
+The selected mathematical statements in examples/minif2f.json and the
+corresponding declarations in reference/Proofs.lean are adapted from miniF2F.
+Copyright (c) 2021 OpenAI. All rights reserved.
+Google DeepMind's corrected Lean 4 edition, Apache License 2.0.
+https://github.com/google-deepmind/miniF2F/blob/f0a20e14c1eeccd859d51bb4c2b3ee487889c303/MiniF2F/Test.lean
+The adaptations use explicit universal quantification, Nat and Int names,
+and single-line statements. The proof scripts were found locally.
+
+The example checkpoint and supervised transitions were generated locally
+using the propositions in examples/problems.json and this implementation.

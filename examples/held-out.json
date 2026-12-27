@@ -1,0 +1,10 @@
+[
+  {"id":"and-associate","statement":"∀ A B C : Prop, (A ∧ B) ∧ C → A ∧ (B ∧ C)"},
+  {"id":"compose","statement":"∀ P Q R : Prop, (Q → R) → (P → Q) → P → R"},
+  {"id":"iff-symmetry","statement":"∀ P Q : Prop, (P ↔ Q) → (Q ↔ P)"},
+  {"id":"map-equality","statement":"∀ (f : Nat → Nat) (x y : Nat), x = y → f x = f y"},
+  {"id":"sum-bound","statement":"∀ x y : Nat, x + y ≤ 8 → 2 * x + y ≤ 16"},
+  {"id":"existence","statement":"∀ a : Nat, ∃ b : Nat, a + b = a"},
+  {"id":"closed-false","statement":"17 * 19 = 321","disprove":true},
+  {"id":"false-universal","statement":"∀ n : Nat, n < 10","disprove":true}
+]

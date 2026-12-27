@@ -1,0 +1,387 @@
+[
+  {
+    "observation": "⊢ True",
+    "tactic": "trivial",
+    "value": -1
+  },
+  {
+    "observation": "⊢ 3 + 4 = 7",
+    "tactic": "rfl",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ¬False",
+    "tactic": "trivial",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (a : Nat), a = a",
+    "tactic": "omega",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (a : Nat), a + 1 > a",
+    "tactic": "omega",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (n : Nat), n + 0 = n",
+    "tactic": "omega",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (n : Nat), 0 + n = n",
+    "tactic": "omega",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (a b : Nat), a + b = b + a",
+    "tactic": "omega",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (n : Nat), n ≤ 2 * n",
+    "tactic": "omega",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (P : Prop), P → P",
+    "tactic": "intro h1",
+    "value": -3
+  },
+  {
+    "observation": "h1 : Prop\n⊢ h1 → h1",
+    "tactic": "intro h2",
+    "value": -2
+  },
+  {
+    "observation": "h1 : Prop\nh2 : h1\n⊢ h1",
+    "tactic": "assumption",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (P Q : Prop), P → Q → P",
+    "tactic": "intro h1",
+    "value": -5
+  },
+  {
+    "observation": "h1 : Prop\n⊢ ∀ (Q : Prop), h1 → Q → h1",
+    "tactic": "intro h2",
+    "value": -4
+  },
+  {
+    "observation": "h1 h2 : Prop\n⊢ h1 → h2 → h1",
+    "tactic": "intro h3",
+    "value": -3
+  },
+  {
+    "observation": "h1 h2 : Prop\nh3 : h1\n⊢ h2 → h1",
+    "tactic": "intro h4",
+    "value": -2
+  },
+  {
+    "observation": "h1 h2 : Prop\nh3 : h1\nh4 : h2\n⊢ h1",
+    "tactic": "assumption",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (P Q : Prop), P → Q → Q",
+    "tactic": "intro h1",
+    "value": -5
+  },
+  {
+    "observation": "h1 : Prop\n⊢ ∀ (Q : Prop), h1 → Q → Q",
+    "tactic": "intro h2",
+    "value": -4
+  },
+  {
+    "observation": "h1 h2 : Prop\n⊢ h1 → h2 → h2",
+    "tactic": "intro h3",
+    "value": -3
+  },
+  {
+    "observation": "h1 h2 : Prop\nh3 : h1\n⊢ h2 → h2",
+    "tactic": "intro h4",
+    "value": -2
+  },
+  {
+    "observation": "h1 h2 : Prop\nh3 : h1\nh4 : h2\n⊢ h2",
+    "tactic": "assumption",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (A B : Prop), A ∧ B → A",
+    "tactic": "intro h1",
+    "value": -4
+  },
+  {
+    "observation": "h1 : Prop\n⊢ ∀ (B : Prop), h1 ∧ B → h1",
+    "tactic": "intro h2",
+    "value": -3
+  },
+  {
+    "observation": "h1 h2 : Prop\n⊢ h1 ∧ h2 → h1",
+    "tactic": "intro h3",
+    "value": -2
+  },
+  {
+    "observation": "h1 h2 : Prop\nh3 : h1 ∧ h2\n⊢ h1",
+    "tactic": "exact h3.1",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (P Q : Prop), P ∧ Q → Q",
+    "tactic": "intro h1",
+    "value": -4
+  },
+  {
+    "observation": "h1 : Prop\n⊢ ∀ (Q : Prop), h1 ∧ Q → Q",
+    "tactic": "intro h2",
+    "value": -3
+  },
+  {
+    "observation": "h1 h2 : Prop\n⊢ h1 ∧ h2 → h2",
+    "tactic": "intro h3",
+    "value": -2
+  },
+  {
+    "observation": "h1 h2 : Prop\nh3 : h1 ∧ h2\n⊢ h2",
+    "tactic": "exact h3.2",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (P : Prop), P → P ∧ P",
+    "tactic": "intro h1",
+    "value": -3
+  },
+  {
+    "observation": "h1 : Prop\n⊢ h1 → h1 ∧ h1",
+    "tactic": "intro h2",
+    "value": -2
+  },
+  {
+    "observation": "h1 : Prop\nh2 : h1\n⊢ h1 ∧ h1",
+    "tactic": "trivial",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (A B : Prop), A → B → A ∧ B",
+    "tactic": "trivial",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (P Q : Prop), P → P ∨ Q",
+    "tactic": "intro h1",
+    "value": -5
+  },
+  {
+    "observation": "h1 : Prop\n⊢ ∀ (Q : Prop), h1 → h1 ∨ Q",
+    "tactic": "intro h2",
+    "value": -4
+  },
+  {
+    "observation": "h1 h2 : Prop\n⊢ h1 → h1 ∨ h2",
+    "tactic": "intro h3",
+    "value": -3
+  },
+  {
+    "observation": "h1 h2 : Prop\nh3 : h1\n⊢ h1 ∨ h2",
+    "tactic": "left",
+    "value": -2
+  },
+  {
+    "observation": "h1 h2 : Prop\nh3 : h1\n⊢ h1",
+    "tactic": "assumption",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (P Q : Prop), Q → P ∨ Q",
+    "tactic": "intro h1",
+    "value": -5
+  },
+  {
+    "observation": "h1 : Prop\n⊢ ∀ (Q : Prop), Q → h1 ∨ Q",
+    "tactic": "intro h2",
+    "value": -4
+  },
+  {
+    "observation": "h1 h2 : Prop\n⊢ h2 → h1 ∨ h2",
+    "tactic": "intro h3",
+    "value": -3
+  },
+  {
+    "observation": "h1 h2 : Prop\nh3 : h2\n⊢ h1 ∨ h2",
+    "tactic": "right",
+    "value": -2
+  },
+  {
+    "observation": "h1 h2 : Prop\nh3 : h2\n⊢ h2",
+    "tactic": "assumption",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (P : Prop), P ↔ P",
+    "tactic": "intro h1",
+    "value": -2
+  },
+  {
+    "observation": "h1 : Prop\n⊢ h1 ↔ h1",
+    "tactic": "rfl",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (A B : Prop), (A → B) → A → B",
+    "tactic": "intro h1",
+    "value": -4
+  },
+  {
+    "observation": "h1 : Prop\n⊢ ∀ (B : Prop), (h1 → B) → h1 → B",
+    "tactic": "intro h2",
+    "value": -3
+  },
+  {
+    "observation": "h1 h2 : Prop\n⊢ (h1 → h2) → h1 → h2",
+    "tactic": "intro h3",
+    "value": -2
+  },
+  {
+    "observation": "h1 h2 : Prop\nh3 : h1 → h2\n⊢ h1 → h2",
+    "tactic": "assumption",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (P Q R : Prop), (P → Q) → (Q → R) → P → R",
+    "tactic": "intro h1",
+    "value": -9
+  },
+  {
+    "observation": "h1 : Prop\n⊢ ∀ (Q R : Prop), (h1 → Q) → (Q → R) → h1 → R",
+    "tactic": "intro h2",
+    "value": -8
+  },
+  {
+    "observation": "h1 h2 : Prop\n⊢ ∀ (R : Prop), (h1 → h2) → (h2 → R) → h1 → R",
+    "tactic": "intro h3",
+    "value": -7
+  },
+  {
+    "observation": "h1 h2 h3 : Prop\n⊢ (h1 → h2) → (h2 → h3) → h1 → h3",
+    "tactic": "intro h4",
+    "value": -6
+  },
+  {
+    "observation": "h1 h2 h3 : Prop\nh4 : h1 → h2\n⊢ (h2 → h3) → h1 → h3",
+    "tactic": "intro h5",
+    "value": -5
+  },
+  {
+    "observation": "h1 h2 h3 : Prop\nh4 : h1 → h2\nh5 : h2 → h3\n⊢ h1 → h3",
+    "tactic": "intro h6",
+    "value": -4
+  },
+  {
+    "observation": "h1 h2 h3 : Prop\nh4 : h1 → h2\nh5 : h2 → h3\nh6 : h1\n⊢ h3",
+    "tactic": "apply h5",
+    "value": -3
+  },
+  {
+    "observation": "h1 h2 h3 : Prop\nh4 : h1 → h2\nh5 : h2 → h3\nh6 : h1\n⊢ h2",
+    "tactic": "apply h4",
+    "value": -2
+  },
+  {
+    "observation": "h1 h2 h3 : Prop\nh4 : h1 → h2\nh5 : h2 → h3\nh6 : h1\n⊢ h1",
+    "tactic": "assumption",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (P Q : Prop), P ∧ Q → Q ∧ P",
+    "tactic": "intro h1",
+    "value": -5
+  },
+  {
+    "observation": "h1 : Prop\n⊢ ∀ (Q : Prop), h1 ∧ Q → Q ∧ h1",
+    "tactic": "intro h2",
+    "value": -4
+  },
+  {
+    "observation": "h1 h2 : Prop\n⊢ h1 ∧ h2 → h2 ∧ h1",
+    "tactic": "intro h3",
+    "value": -3
+  },
+  {
+    "observation": "h1 h2 : Prop\nh3 : h1 ∧ h2\n⊢ h2 ∧ h1",
+    "tactic": "constructor",
+    "value": -2
+  },
+  {
+    "observation": "case left\nh1 h2 : Prop\nh3 : h1 ∧ h2\n⊢ h2",
+    "tactic": "exact h3.2",
+    "value": -1
+  },
+  {
+    "observation": "case right\nh1 h2 : Prop\nh3 : h1 ∧ h2\n⊢ h1",
+    "tactic": "exact h3.1",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (P : Prop), P → ¬¬P",
+    "tactic": "intro h1",
+    "value": -4
+  },
+  {
+    "observation": "h1 : Prop\n⊢ h1 → ¬¬h1",
+    "tactic": "intro h2",
+    "value": -3
+  },
+  {
+    "observation": "h1 : Prop\nh2 : h1\n⊢ ¬¬h1",
+    "tactic": "intro h3",
+    "value": -2
+  },
+  {
+    "observation": "h1 : Prop\nh2 : h1\nh3 : ¬h1\n⊢ False",
+    "tactic": "trivial",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∀ (P : Prop), ¬(P ∧ ¬P)",
+    "tactic": "intro h1",
+    "value": -4
+  },
+  {
+    "observation": "h1 : Prop\n⊢ ¬(h1 ∧ ¬h1)",
+    "tactic": "intro h2",
+    "value": -3
+  },
+  {
+    "observation": "h1 : Prop\nh2 : h1 ∧ ¬h1\n⊢ False",
+    "tactic": "rcases h2 with ⟨h3, h4⟩",
+    "value": -2
+  },
+  {
+    "observation": "h1 : Prop\nh3 : h1\nh4 : ¬h1\n⊢ False",
+    "tactic": "trivial",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∃ n, n = 0",
+    "tactic": "exists 0",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ∃ n, n = 1",
+    "tactic": "exists 1",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ¬9 = 4",
+    "tactic": "trivial",
+    "value": -1
+  },
+  {
+    "observation": "⊢ ¬1 < 0",
+    "tactic": "omega",
+    "value": -1
+  }
+]
