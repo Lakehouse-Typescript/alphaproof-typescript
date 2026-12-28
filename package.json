@@ -6,7 +6,7 @@
     "type": "git",
     "url": "git+https://github.com/Lakehouse-Typescript/alphaproof-typescript.git"
   },
-  "homepage": "https://github.com/Lakehouse-Typescript/alphaproof-typescript",
+  "homepage": "https://github.com/Lakehouse-Typescript/alphaproof-typescript#readme",
   "bugs": {
     "url": "https://github.com/Lakehouse-Typescript/alphaproof-typescript/issues"
   },
@@ -40,6 +40,7 @@
     "scripts/*.mjs",
     "reference/README.md",
     "FEATURES.md",
+    "GUIDE.md",
     "NOTICE",
     "LICENSE",
     "reference/*.mjs",

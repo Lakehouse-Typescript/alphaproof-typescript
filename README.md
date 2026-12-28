@@ -1,6 +1,8 @@
 # AlphaProof TypeScript — Lean 4 proof search and verification
 
-Search for a proof with a neural policy, then verify it in a fresh Lean 4 process. This independent implementation of [AlphaProof](https://doi.org/10.1038/s41586-025-09833-y) runs locally on a CPU with Node.js 20+.
+Search for a proof with a neural policy, then verify it in a fresh Lean 4 process. This independent implementation of [AlphaProof](https://doi.org/10.1038/s41586-025-09833-y) runs locally on a CPU.
+
+Node.js 20+ · [Quick start](#quick-start) · [Features](https://github.com/Lakehouse-Typescript/alphaproof-typescript/blob/main/FEATURES.md) · [Guide](https://github.com/Lakehouse-Typescript/alphaproof-typescript/blob/main/GUIDE.md) · [Ecosystem](https://github.com/Lakehouse-Typescript/lakehouse-ecosystem-docs) · [Apache 2.0](LICENSE) · [Notice](NOTICE)
 
 ## Quick start
 
@@ -32,5 +34,3 @@ To search for your own proof, run `node dist/cli.js prove '∀ n : Nat, n + 4 �
 Lean elaboration runs with your operating system permissions. Use trusted inputs, imports and tactics. Isolate externally supplied code.
 
 [Library and CLI](GUIDE.md) · [Training](GUIDE.md#train-and-adapt) · [Evaluation](reference/README.md) · [Verified proofs](reference/Proofs.lean)
-
-[Features](FEATURES.md) · [Apache 2.0](LICENSE) · [NOTICE](NOTICE)
