@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { createRequire } from "node:module";
 import { readFile, writeFile } from "node:fs/promises";
 import { parseArgs } from "node:util";
 import {
@@ -15,8 +16,11 @@ import {
   type Transition,
 } from "./index.js";
 
-const usage = `alphaproof-ts — Lean 4 proof search
+const usage = `alphaproof-ts: Lean 4 proof search
 
+Usage: alphaproof-ts <command> [arguments] [options]
+
+Examples:
   alphaproof-ts prove '∀ P : Prop, P → P' [--out Theorem.lean]
   alphaproof-ts disprove '2 + 2 = 5'
   alphaproof-ts verify 'True' 'trivial'
@@ -32,9 +36,16 @@ const usage = `alphaproof-ts — Lean 4 proof search
   --timeout N      milliseconds per Lean request
   --seed N         curriculum random seed
   --trace          print visited states and tactics to stderr
-  --json           print machine-readable output`;
+  --json           print machine-readable output
+  -h, --help       show this help
+      --version    print the package version`;
 
 async function main() {
+  if (process.argv.length === 3 && process.argv[2] === "--version") {
+    const { version } = createRequire(import.meta.url)("../package.json") as { version: string };
+    console.log(version);
+    return;
+  }
   const { values: v, positionals } = parseArgs({
     allowPositionals: true,
     options: {
@@ -172,6 +183,9 @@ async function main() {
   }
 }
 main().catch((error) => {
+  if (error instanceof Error && "code" in error && error.code === "ERR_PARSE_ARGS_UNKNOWN_OPTION") {
+    error.message = error.message.split(". To specify a positional argument")[0] + "\nRun alphaproof-ts --help for usage.";
+  }
   console.error(error.message);
   process.exitCode = 2;
 });

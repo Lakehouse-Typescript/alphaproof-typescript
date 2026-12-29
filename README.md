@@ -1,20 +1,22 @@
-# AlphaProof TypeScript — Lean 4 proof search and verification
+# AlphaProof TypeScript
 
-Search for a proof with a neural policy, then verify it in a fresh Lean 4 process. This independent implementation of [AlphaProof](https://doi.org/10.1038/s41586-025-09833-y) runs locally on a CPU.
+This independent TypeScript implementation of [AlphaProof](https://doi.org/10.1038/s41586-025-09833-y) uses a neural policy to search for proofs on your CPU. A fresh Lean 4 process verifies each proof it finds.
 
 Node.js 20+ · [Quick start](#quick-start) · [Features](https://github.com/Lakehouse-Typescript/alphaproof-typescript/blob/main/FEATURES.md) · [Guide](https://github.com/Lakehouse-Typescript/alphaproof-typescript/blob/main/GUIDE.md) · [Ecosystem](https://github.com/Lakehouse-Typescript/lakehouse-ecosystem-docs) · [Apache 2.0](LICENSE) · [Notice](NOTICE)
 
 ## Quick start
 
-Run the [proof examples](examples/prove.mjs) from the checkout. If Lean is on your `PATH`, skip the setup command. On Linux x64, setup downloads Lean 4.37.1 into the user cache and uses curl, tar, zstd and about 4 GB of free space.
+Run the [proof examples](examples/prove.mjs) from the repository root. If Lean 4 is on your `PATH`, go straight from `npm ci` to `npm run demo`.
+
+On Linux x64, `setup:lean` installs Lean 4.37.1 in your user cache. You’ll need `curl`, `tar`, `zstd` and about 4 GB of free space.
 
 ```sh
 npm ci
-npm run setup:lean
+npm run setup:lean  # Linux x64, only if you need Lean
 npm run demo
 ```
 
-The first proof reverses the order of two propositions in a conjunction. The two bullets solve the goals created by `constructor`.
+The first proof starts with `P` and `Q` and proves `Q ∧ P`. The `constructor` tactic splits the goal in two. Each `assumption` supplies one of the propositions.
 
 ```lean
 theorem alphaProofResult : (∀ P Q : Prop, P → Q → Q ∧ P) := by
