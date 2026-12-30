@@ -69,13 +69,17 @@
     "reference:package": "node reference/package.mjs",
     "reference:dataset": "node reference/dataset.mjs",
     "reference:evaluation": "npm run benchmark && node scripts/benchmark.mjs --grammar && node reference/evaluation.mjs",
-    "coverage": "npm run build && node --experimental-test-coverage --test-coverage-include='dist/*.js' --test test/*.test.mjs test/*.lean.mjs"
+    "coverage": "npm run build && node --experimental-test-coverage --test-coverage-include='dist/*.js' --test test/*.test.mjs test/*.lean.mjs",
+    "lint": "node scripts/lint.mjs",
+    "lint:folders": "node scripts/lint.mjs --folders",
+    "lint:code": "oxlint . --disable-nested-config --format unix"
   },
   "dependencies": {
     "pytorch-typescript": ">=0.2"
   },
   "devDependencies": {
     "@types/node": ">=20",
+    "oxlint": ">=1.95.0",
     "typescript": ">=5.9",
     "prettier": ">=3"
   }
