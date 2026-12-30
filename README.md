@@ -2,7 +2,7 @@
 
 This independent TypeScript implementation of [AlphaProof](https://doi.org/10.1038/s41586-025-09833-y) uses a neural policy to search for proofs on your CPU. A fresh Lean 4 process verifies each proof it finds.
 
-Node.js 20+ · [Quick start](#quick-start) · [Features](https://github.com/Lakehouse-Typescript/alphaproof-typescript/blob/main/FEATURES.md) · [Guide](https://github.com/Lakehouse-Typescript/alphaproof-typescript/blob/main/GUIDE.md) · [Ecosystem](https://github.com/Lakehouse-Typescript/lakehouse-ecosystem-docs) · [Apache 2.0](LICENSE) · [Notice](NOTICE)
+Node.js 20+ · [Quick start](#quick-start) · [CLI](#command-line) · [Features](https://github.com/Lakehouse-Typescript/alphaproof-typescript/blob/main/FEATURES.md) · [Guide](https://github.com/Lakehouse-Typescript/alphaproof-typescript/blob/main/GUIDE.md) · [Ecosystem](https://github.com/Lakehouse-Typescript/lakehouse-ecosystem-docs) · [Apache 2.0](LICENSE) · [Notice](NOTICE)
 
 ## Quick start
 
@@ -34,5 +34,11 @@ The next examples use the bundled transformer to prove an inequality and show th
 To search for your own proof, run `node dist/cli.js prove '∀ n : Nat, n + 4 ≤ 2 * n + 5'`. A successful search prints a complete Lean file.
 
 Lean elaboration runs with your operating system permissions. Use trusted inputs, imports and tactics. Isolate externally supplied code.
+
+## Command line
+
+After `npm run build`, use `node dist/cli.js --help` for options or `node dist/cli.js --version` to check the version. The installed command is `alphaproof-ts`.
+
+With Lean on your path, try `node dist/cli.js prove '∀ P : Prop, P → P'`. The implication uses its hypothesis directly. Compare the proof with the [verified examples](reference/Proofs.lean).
 
 [Library and CLI](GUIDE.md) · [Training](GUIDE.md#train-and-adapt) · [Evaluation](reference/README.md) · [Verified proofs](reference/Proofs.lean)
