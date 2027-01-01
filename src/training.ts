@@ -83,10 +83,10 @@ export interface Task {
   disprove: boolean;
   simulations: number;
 }
-type Result = "proved" | "disproved" | "failed";
+export type MatchResult = "proved" | "disproved" | "failed";
 
 export class Matchmaker {
-  private outcomes = new Map<string, Result[]>();
+  private outcomes = new Map<string, MatchResult[]>();
   readonly config: Curriculum;
 
   constructor(statements: readonly string[], cfg: Partial<Curriculum> = {}) {
@@ -130,7 +130,7 @@ export class Matchmaker {
     return attempts;
   }
 
-  record(statement: string, result: Result) {
+  record(statement: string, result: MatchResult) {
     const attempts = this.results(statement);
     if (attempts.includes("disproved")) return;
     attempts.push(result);

@@ -52,7 +52,7 @@ export function leanTactics(observation: string): string[] {
 }
 
 export function rankedTactics(
-  scores: Map<string, number>,
+  scores: ReadonlyMap<string, number>,
   request: SampleRequest,
   value: number,
 ): Evaluation {
