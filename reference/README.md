@@ -1,5 +1,7 @@
 # Reproduce the results
 
+[Project overview](../README.md) · [Quick start](../README.md#quick-start) · [CLI](../README.md#command-line) · [Features](../FEATURES.md) · [Guide](../GUIDE.md)
+
 The local evaluation uses Node.js 24.16.0, Lean 4.37.1 and pytorch-typescript 0.2.1 on Linux x64. Run the commands from the project root. The complete evaluation is a local, opt-in check.
 
 ```sh

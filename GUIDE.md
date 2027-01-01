@@ -1,6 +1,8 @@
 # Lean proof search and training guide
 
-[Quick start](README.md) · [Library](#use-the-library) · [Training](#train-and-adapt) · [Evaluation](#local-evaluation) · [Development](#development)
+[Project overview](README.md) · [Quick start](README.md#quick-start) · [CLI](README.md#command-line) · [Features](FEATURES.md)
+
+[Library](#use-the-library) · [Training](#train-and-adapt) · [Evaluation](#local-evaluation) · [Development](#development)
 
 ## Prove a statement
 

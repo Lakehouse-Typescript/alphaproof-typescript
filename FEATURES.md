@@ -1,5 +1,9 @@
 # Implementation guide
 
+[Project overview](README.md) · [Quick start](README.md#quick-start) · [CLI](README.md#command-line) · [Guide](GUIDE.md)
+
+[From a proposition to a proof](#from-a-proposition-to-a-proof) · [Search settings](#search-settings) · [Model and learning](#model-and-learning) · [Translation and extension points](#translation-and-extension-points)
+
 [Hubert et al.](https://doi.org/10.1038/s41586-025-09833-y) describe a large theorem prover trained through interaction with Lean. This implementation uses their search equations and training objectives in a local learning loop. The [paper and supplementary material](https://pmc.ncbi.nlm.nih.gov/articles/PMC12999475/) give the scientific reference.
 
 ## From a proposition to a proof

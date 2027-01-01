@@ -37,8 +37,8 @@ Examples:
   --seed N         curriculum random seed
   --trace          print visited states and tactics to stderr
   --json           print machine-readable output
-  -h, --help       show this help
-      --version    print the package version`;
+  -h, --help       Show this help
+      --version    Print the installed version`;
 
 async function main() {
   if (process.argv.length === 3 && process.argv[2] === "--version") {
