@@ -1,3 +1,4 @@
+/// <reference lib="esnext.disposable" preserve="true" />
 import { spawn, type ChildProcessWithoutNullStreams } from "node:child_process";
 import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -228,6 +229,10 @@ export class LeanSession implements Environment {
     this.process.kill("SIGKILL");
     await this.done;
   }
+
+  [Symbol.asyncDispose](): Promise<void> {
+    return this.close();
+  }
 }
 
 export function theoremSource(
@@ -294,4 +299,8 @@ export async function verify(
     });
     child.stdin.end(source);
   });
+}
+
+export function isInvalidProposition(error: unknown): error is InvalidProposition {
+  return error instanceof InvalidProposition;
 }

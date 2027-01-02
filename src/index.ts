@@ -6,6 +6,7 @@ export {
   verify,
   type LeanOptions,
   type Verification,
+  isInvalidProposition,
 } from "./lean.js";
 export { ProofNetwork, type Losses, type NetworkOptions } from "./network.js";
 export { grammarPolicy, leanTactics, rankedTactics, type Candidates } from "./policy.js";

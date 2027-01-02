@@ -1,1 +1,1 @@
-export { InvalidProposition } from "./lean.js";
+export { InvalidProposition, isInvalidProposition } from "./lean.js";

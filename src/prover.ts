@@ -1,3 +1,4 @@
+/// <reference lib="esnext.disposable" preserve="true" />
 import { readFileSync } from "node:fs";
 import {
   goalFor,
@@ -125,6 +126,10 @@ export class LeanProver {
 
   close() {
     return this.session.close();
+  }
+
+  [Symbol.asyncDispose](): Promise<void> {
+    return this.close();
   }
 }
 
