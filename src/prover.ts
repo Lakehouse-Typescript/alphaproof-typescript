@@ -12,11 +12,13 @@ import {
   extractTransitions,
   renderProof,
   search,
-  type Policy,
-  type SearchOptions,
-  type SearchStats,
-  type Transition,
 } from "./search.js";
+import type {
+  Policy,
+  SearchOptions,
+  SearchStats,
+  Transition,
+} from "./search-model.js";
 
 export function pretrained(): ProofNetwork {
   return ProofNetwork.load(

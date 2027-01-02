@@ -1,4 +1,4 @@
-# AlphaProof TypeScript
+# AlphaProof TypeScript - Find and verify Lean 4 proofs with neural search
 
 This independent TypeScript implementation of [AlphaProof](https://doi.org/10.1038/s41586-025-09833-y) uses a neural policy to search for proofs on your CPU. A fresh Lean 4 process verifies each proof it finds.
 

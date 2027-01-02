@@ -4,11 +4,8 @@ import { fileURLToPath } from "node:url";
 import { homedir } from "node:os";
 import { join } from "node:path";
 import { createInterface } from "node:readline";
-import {
-  positiveInteger,
-  type Environment,
-  type ProofState,
-} from "./search.js";
+import { positiveInteger } from "./validation.js";
+import type { Environment, ProofState } from "./search-model.js";
 
 export interface LeanOptions {
   /** Path to lean. LEAN_BIN, the setup script's cache, and PATH are also supported. */

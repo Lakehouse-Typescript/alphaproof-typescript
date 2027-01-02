@@ -1,6 +1,7 @@
 import { grammarPolicy } from "./policy.js";
 import { type LeanProver } from "./prover.js";
-import { positiveInteger, type Policy } from "./search.js";
+import { positiveInteger } from "./validation.js";
+import type { Policy } from "./search-model.js";
 
 /** Lean binders include assumptions. Keeping them separate lets us check for vacuity. */
 export interface Formalization {

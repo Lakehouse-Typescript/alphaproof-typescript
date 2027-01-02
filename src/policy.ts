@@ -1,4 +1,4 @@
-import type { Evaluation, Policy, Proposal, SampleRequest } from "./search.js";
+import type { Evaluation, Policy, Proposal, SampleRequest } from "./search-model.js";
 
 /** Offers a finite grammar of tactics grounded in the current local context. */
 export type Candidates = (observation: string) => readonly string[];

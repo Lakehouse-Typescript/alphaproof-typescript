@@ -1,10 +1,7 @@
 import { type Losses, ProofNetwork } from "./network.js";
 import { type Attempt, type LeanProver } from "./prover.js";
-import {
-  positiveInteger,
-  type SearchOptions,
-  type Transition,
-} from "./search.js";
+import { positiveInteger } from "./validation.js";
+import type { SearchOptions, Transition } from "./search-model.js";
 
 export type Random = () => number;
 export function seededRandom(seed = 42): Random {

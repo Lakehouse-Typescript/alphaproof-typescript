@@ -1,11 +1,7 @@
 import { nn, optim, torch, type Tensor } from "pytorch-typescript";
 import { leanTactics, rankedTactics, type Candidates } from "./policy.js";
-import {
-  positiveInteger,
-  type Policy,
-  type SampleRequest,
-  type Transition,
-} from "./search.js";
+import { positiveInteger } from "./validation.js";
+import type { Policy, SampleRequest, Transition } from "./search-model.js";
 
 const WIDTH = 16,
   HEADS = 2,
